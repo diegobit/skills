@@ -4,6 +4,7 @@ My agent skills
 
 | Skill | What it does |
 |---|---|
+| [agentic-qa-tests](agentic-qa-tests/) | Run the Agentic QA workflow: test, verify, plan bugs |
 | [docextract](docextract/) | Extract and summarize documents locally |
 | [file-pr](file-pr/) | Open a concise pull request |
 | [leaving-pr-comments](leaving-pr-comments/) | Write clear GitHub PR comments |
@@ -35,6 +36,7 @@ Most skills are instructions only. The exceptions:
 
 | Skill | Needs |
 |---|---|
+| agentic-qa-tests | a harness with subagents: each of its four phases runs in a fresh one |
 | docextract | [`uv`](https://docs.astral.sh/uv/) (it runs the scripts and installs their Python packages on first use). OCR of scanned pages uses Apple's Vision framework, so it needs macOS and the Xcode command line tools; the rest works anywhere. |
 | file-pr, review-loop | [`gh`](https://cli.github.com/), signed in |
 | telegram-notify | a `tg "<message>"` command on `PATH` that sends you a Telegram message (`-s` for a silent one). Mine is not in this repo. |
